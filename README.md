@@ -1,5 +1,3 @@
-![Header](./header.png)
-
 ```bash
 > help --info
 > Studied Electrical Engineering but found passion in coding.
